@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact">
+    <meta name="author" content="Temiloluwa">
+    <title>Contact</title>
+    <link rel="icon" href="../images/telephone.png?v=2" type="image/png">
+    <style>
+        select {
+            padding: 6px;
+        }
+        form {
+            margin-bottom: 75px;
+        }
+        label,input {
+            margin: 5px;
+        }
+        footer {
+            margin-top: 70px;
+        }
+
+        footer p {
+            text-align: center;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <header>
+            <h1>Contact Page</h1>
+        </header>
+    </div>
+    <nav>
+        <a href="../index.html">Home</a> |
+        <a href="education.html">Education</a>
+    </nav>
+
+    <main>
+
+        <p>You can contact me either by form or by Email &amp; Social Media</p>
+
+        <section>
+            <h2>1. Form</h2>
+            <p>Kindly fill this form:</p>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Details</legend>
+
+                        <label for="fullname">Full name</label>
+                        <input type="text" id="fullname" name="fullname" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="example@gmail.com">
+
+                        <br>
+
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="email" autocomplete="tel" pattern="[+0-9 ]{7,20}" required placeholder="080 1234 5678">
+                    </fieldset>
+                
+                    <br><br>
+                
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" minlength="8">
+                
+                    <label for="dob">Date of birth</label>
+                    <input type="date" id="dob" name="dob">
+                
+                    <br><br>
+                
+                    <fieldset>
+                        <legend>Gender</legend>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="other" name="gender" value="other">
+                        <label for="other">Other</label>
+                    </fieldset>
+                
+                    <br><br>
+                
+                    <label for="course">Course</label>
+                    <select id="course" name="course">
+                        <option value="">-- Select a Course --</option>
+                        <option value="html">HTML</option>
+                        <option value="css">CSS</option>
+                        <option value="javascript">JavaScript</option>
+                    </select>
+                
+                    <br><br>
+                
+                    <fieldset>
+                        <legend>Interests</legend>
+                        <input type="checkbox" id="music" name="interests" value="music">
+                        <label for="music">Music</label>
+
+                        <input type="checkbox" id="sports" name="interests" value="sports">
+                        <label for="sports">Sports</label>
+
+                        <input type="checkbox" id="coding" name="interests" value="coding">
+                        <label for="coding">Coding</label>
+                    </fieldset>
+                
+                    <br><br>
+                
+                    <label for="message">Message</label>
+                    <br>
+                    <textarea id="message" name="message" rows="4" placeholder="Write a message here"></textarea>
+                
+                    <br><br>
+                
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </form>
+        </section>
+
+        <section>
+            <h2>2. Email &amp; Social Media:</h2>
+
+            <p>Email: <a href="mailto:folakemishoyinka919@gmail.com">folakemishoyinka919@gmail.com</a></p>
+
+            <p>WhatsApp Direct Message: <a href="https://wa.me/2348167354450?text=Hi%20Temiloluwa,%20I%20saw%20your%20CV%20website" target="_blank" rel="noopener noreferrer">Message me</a></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Contact Page<p>
+        <p>Temiloluwa Soyinka</p>
+        <p>&copy; 2026 All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
