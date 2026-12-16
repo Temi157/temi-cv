@@ -1,0 +1,55 @@
+body {
+  background-color: #f4f7fb;
+}
+
+p {
+  color: red;
+}
+
+h2 {
+  color: green;
+}
+
+h1 {
+  font-family: Arial, sans-serif;
+}
+
+p {
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  color: #0b2a6b;
+}
+
+img {
+    border-radius: 50%;
+    object-fit: cover;
+    width: 250px;
+    height: 250px;
+}
+
+footer {
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+.card {
+  background-color: white;
+}
+
+#main-title {
+  text-transform: uppercase;
+}
+
+h1, h2, h3 {
+  color: #0b2a6b;
+}
+
+nav a {
+  text-decoration: none;
+}
