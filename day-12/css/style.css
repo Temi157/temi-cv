@@ -1,0 +1,101 @@
+body {
+  background-color: #f4f7fb;
+  font-family: "Open Sans", sans-serif;
+  line-height: 1.6;
+}
+
+h1 {
+  font-family: Arial, sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+a {
+  color: #0b2a6b;
+}
+
+.profile-figure {
+  margin: 15px auto;      /* centres the figure box on the page */
+  text-align: center;  /* centres the caption text */
+  width: fit-content;  /* shrinks the figure to fit the photo */
+}
+
+.profile-figure img {
+  display: block;      /* stops the small gap under inline images */
+  margin: 0 auto;
+  border-radius: 50%;
+  object-fit: cover;      /* centres the image inside the figure */
+  width: 250px;
+  height: 250px;
+}
+
+footer {
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+.card {
+  background-color: white;
+}
+
+#main-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+p {
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: #0b2a6b;
+  font-family: "Montserrat", sans-serif;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+form {
+  background-color: #ffffff;
+  border: 1px solid #333;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.achieve {
+  background-color: white;
+  border: 1px solid #0b2a6b;
+  padding: 10px;
+  border-radius: 9px;
+  width: fit-content;
+  margin-top: 30px;
+}
+
+.l {
+  border-left: 4px solid #6CABDD;
+  margin-bottom: 20px;
+}
+
+.hero {
+  background-image: url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 4em 1em;
+  text-align: center;
+}
