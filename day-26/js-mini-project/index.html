@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 26 Mini-Project: Bill Splitter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <h1>Bill Splitter</h1>
+    <form id="bill-form" novalidate>
+      <label for="bill">Bill amount (₦)</label>
+      <input type="number" id="bill">
+
+      <label for="tip">Tip (%)</label>
+      <input type="number" id="tip">
+      <div id="tip-buttons"></div>
+
+      <label for="people">Number of people</label>
+      <input type="number" id="people">
+
+      <button type="submit">Calculate</button>
+      <button type="button" id="reset-btn">Reset</button>
+    </form>
+    <p id="error" role="alert"></p>
+    <section id="result"></section>
+  </main>
+    <footer>
+        <p>&copy; 2027 Temiloluwa. All rights reserved.</p>
+    </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
